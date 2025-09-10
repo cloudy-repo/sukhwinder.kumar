@@ -1,5 +1,3 @@
-# sukhwinder.kumar
-
 # 👋 Hi, I'm Sukhwinder Kumar
 
 Engineer III in Software Engineering | Aspiring AI Developer | Based in Chandigarh 🇮🇳
@@ -40,3 +38,12 @@ Welcome to my GitHub portfolio! I'm currently expanding my expertise into Artifi
 - ✅ Deep Learning Specialization – DeepLearning.AI
 - ✅ Python for Data Science – Kaggle
 
+---
+
+## 📫 Connect with Me
+
+- 🌐 [LinkedIn](https://linkedin.com/in/your.com
+
+---
+
+> “Learning never exhausts the mind.” – Leonardo da Vinci
